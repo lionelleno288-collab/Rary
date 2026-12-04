@@ -1,0 +1,223 @@
+/* Complète style.css. Même langage visuel que l'index. */
+
+:root { --jagged: polygon(0 8%, 2% 0, 98% 0, 100% 10%, 98.5% 30%, 100% 50%, 98.5% 70%, 100% 90%, 98% 100%, 2% 100%, 0 92%, 1.5% 70%, 0 50%, 1.5% 30%); }
+
+/* ---------- EN-TÊTE ---------- */
+.top { 
+  position: relative; 
+  height: 175px;
+  background-image: ;
+ }
+.back {
+  position: absolute; left: 12px; top: 14px; z-index: 2;
+  display: block;
+  width: 96px; height: 96px;      
+  padding: 0;
+  background: none; border: 0; box-shadow: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.back img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.back:active { transform: rotate(-3deg) translate(2px, 2px); box-shadow: 2px 2px 0 #111; }
+
+@media (hover: hover) {
+  .back:hover {
+    animation: sp-jit .18s steps(2) infinite;
+    box-shadow: 4px 4px 0 var(--magenta), 0 0 18px rgba(255, 46, 147, .7);
+  }
+}
+
+@media (hover: hover) {
+  .back:hover {
+    animation: sp-jit .18s steps(2) infinite;
+    transform: rotate(-4deg) scale(1.12);
+  }
+  .back:hover img {
+    filter:
+      drop-shadow(-3px 2px 0 var(--magenta))
+      drop-shadow(3px -2px 0 var(--cyan))
+      drop-shadow(0 0 8px rgba(255, 46, 147, .8));
+  }
+}
+
+.top .wave { position: absolute; right: 18px; top: 18px; width: 120px; }
+
+.logo {
+  position: absolute; left: 20px; top: 10px;
+  width: 250px; margin: 0; line-height: 0; z-index: 1; scale: 80%;
+}
+.week {
+  z-index: 0;
+  scale: 30%;
+  position: absolute;
+  left: -100px;
+  bottom: -240px;
+}
+.note1 {
+  position: absolute; right: -30px; top: 10px; scale: 25%;
+  width: 250px; margin: 0; line-height: 0; z-index: 1;
+}
+.note {
+  position: absolute; left: 220px; top: -90px; scale: 25%;
+  width: 250px; margin: 0; z-index: 2;
+}
+.piano {
+  z-index: 0;
+  scale: 60%;
+  position: absolute;
+  right: 160px;
+  top: 5px;
+  transform: rotate(-30deg);
+}
+.camera {
+  z-index: 3;
+  scale: 15%;
+  position: absolute;
+  right: -70px;
+  top: -85px;
+  transform: rotate(-10deg);
+}
+
+.logo img { display: block; width: 100%; height: auto; scale: 90%; }
+
+.top .badge { top: 66px; right: 14px; font-size: 20px; transform: rotate(6deg); }
+.top .shape--blue-left { top: 85px; }
+.top .shape--blue-right { top: 125px; width: 28px; height: 40px; }
+
+/* ---------- BANDEAU + ÉTIQUETTE (ombre noire qui suit le bord déchiré) ---------- */
+.tape-wrap { margin: 0 8px; position: relative; filter: drop-shadow(6px 8px 0 var(--ink)); }
+.tape-wrap .tape { margin: 0; box-shadow: none; }
+.tape {
+  bottom: 11px;
+  clip-path: polygon(0 4%, 3% 0, 97% 0, 100% 6%, 98% 20%, 100% 38%, 98% 55%, 100% 72%, 97% 100%, 3% 100%, 0 90%, 2% 70%, 0 50%, 2% 30%);
+}
+.name-row { filter: drop-shadow(4px 5px 0 var(--ink)); }
+.name-row .name-tag { box-shadow: none; }
+.name-tag{ background: radial-gradient(rgba(0, 0, 0, .25) 1px, transparent 1.2px) 0 0 / 4px 4px, var(--blue);; }
+
+.shape {
+    position: absolute;
+    background: var(--pink);
+}
+
+/* ---------- PAPIER QUADRILLÉ ---------- */
+.box {
+  margin-top: -22px;
+  padding: 56px 18px 48px;
+  min-height: 70vh;
+  background-color: var(--paper);
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 18px 18px;
+  clip-path: polygon(0 26px, 30% 6px, 60% 34px, 100% 0, 100% 100%, 0 100%);
+}
+
+/* ---------- GRILLE DE PHOTOS ---------- */
+.gallery {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px 18px;
+}
+.gallery li:nth-child(4n+1) { transform: rotate(-2deg); }
+.gallery li:nth-child(4n+2) { transform: rotate(1.5deg) translateY(10px); }
+.gallery li:nth-child(4n+3) { transform: rotate(1deg); }
+.gallery li:nth-child(4n)   { transform: rotate(-1.5deg) translateY(10px); }
+
+/* photo collée : cadre blanc, ombre noire dure, bande adhésive en trame de points */
+.photo {
+  position: relative;
+  display: block; width: 100%;
+  padding: 8px 8px 10px;
+  font-family: inherit; text-align: left; color: var(--ink);
+  background: #fff;
+  border: 1px solid var(--ink);
+  box-shadow: 4px 5px 0 var(--ink);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.photo::before {
+  content: "";
+  position: absolute; top: -10px; left: 50%;
+  width: 56px; height: 18px; margin-left: -28px;
+  background: radial-gradient(rgba(0,0,0,.18) 1px, transparent 1.2px) 0 0 / 4px 4px, var(--yellow);
+  transform: rotate(-4deg);
+}
+.gallery li:nth-child(even) .photo::before {
+  background: radial-gradient(rgba(0,0,0,.25) 1px, transparent 1.2px) 0 0 / 4px 4px, var(--pink);
+  transform: rotate(3deg);
+}
+.photo:active { transform: translate(2px, 2px); box-shadow: 2px 3px 0 var(--ink); }
+
+.frame {
+  position: relative; display: grid; place-items: center;
+  aspect-ratio: 1; overflow: hidden;
+  border: 1px solid var(--ink);
+  background: radial-gradient(rgba(0,0,0,.12) 1px, transparent 1.2px) 0 0 / 4px 4px, #e6e6e6;
+}
+.frame::after {                     /* numéro visible tant que la photo manque */
+  content: attr(data-n);
+  font-size: 26px; font-weight: 800; font-style: italic; color: #999;
+}
+.frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; }
+
+.cap { display: block; min-height: 1.2em; margin-top: 7px; font-size: 11.5px; font-weight: 700; font-style: italic; line-height: 1.2; }
+
+.photo:focus-visible, .back:focus-visible, .nav:focus-visible, .close:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+
+/* ---------- PHOTO EN GRAND : page de papier ---------- */
+dialog { border: 0; background: none; width: min(92vw, 380px); margin: auto; overflow: visible; }
+dialog::backdrop { background: rgba(20, 20, 20, .55); }
+
+.sheet-wrap { position: relative; display: flex; max-height: 86vh; filter: drop-shadow(6px 8px 0 var(--ink)); }
+.sheet-wrap::before {
+  content: "";
+  position: absolute; z-index: 2; top: -12px; left: 50%;
+  width: 110px; height: 26px; margin-left: -55px;
+  background: radial-gradient(rgba(0,0,0,.18) 1px, transparent 1.2px) 0 0 / 4px 4px, var(--yellow);
+  transform: rotate(-3deg);
+}
+.sheet {
+  flex: 1; min-height: 0;
+  display: flex; flex-direction: column;
+  padding: 26px 26px 18px 24px;
+  background-color: var(--paper);
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 18px 18px;
+  clip-path: var(--jagged);
+}
+.sheet header { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; min-height: 40px; }
+.sheet h2 { font-size: 20px; font-style: italic; font-weight: 800; line-height: 1.15; }
+.v-date { margin-top: 3px; font-size: 12px; font-weight: 700; font-style: italic; color: var(--pink); }
+
+.v-photo {
+  flex: 1; min-height: 0; margin: 12px 0;
+  display: grid; place-items: center;
+}
+.v-photo img {
+  max-width: 100%; max-height: 58vh;
+  background: #fff; padding: 6px;
+  border: 1px solid var(--ink); box-shadow: 3px 4px 0 var(--ink);
+}
+
+.close {
+  flex: none; width: 36px; height: 36px; cursor: pointer;
+  font-size: 24px; line-height: 1; font-weight: 800; color: #fff;
+  background: radial-gradient(rgba(0,0,0,.25) 1px, transparent 1.2px) 0 0 / 4px 4px, var(--pink);
+  border: 1px solid var(--ink); box-shadow: 3px 3px 0 var(--ink);
+}
+.sheet footer {
+  display: flex; justify-content: space-between; align-items: center; gap: 8px;
+  padding-top: 12px; border-top: 2px solid var(--ink);
+  font-size: 12px; font-weight: 700; font-style: italic;
+}
+.nav {
+  padding: 8px 12px; cursor: pointer;
+  font-family: inherit; font-size: 13px; font-weight: 800; font-style: italic; color: #fff;
+  background: radial-gradient(rgba(0,0,0,.25) 1px, transparent 1.2px) 0 0 / 4px 4px, var(--pink);
+  border: 1px solid var(--ink); box-shadow: 3px 3px 0 var(--ink);
+}
+.close:active, .nav:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
+.nav:disabled { opacity: .35; cursor: default; box-shadow: none; transform: none; }

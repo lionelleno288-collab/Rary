@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pictures</title>
+<link rel="stylesheet" href="style/style.css">
+<link rel="stylesheet" href="style/Memories.css">
+</head>
+<body>
+<main class="page">
+
+  <header class="top">
+    <a class="back" href="home.html" aria-label="Retour à l’accueil">
+     <img src="src/back.png" alt="">
+    </a>
+    <h1 class="logo">
+      <img src="src/memorieslogo.png" alt="MEMORIES">
+    </h1>
+    <img class="backg" src="src/Bgmem.jpg">
+
+    <div class="deco">
+      <img class="week" src="src/theweek.png">
+      <img class="piano" src="src/Piano.png">
+      <img src="src/noteJ.png" class="note1">
+      <img src="src/note.png" class="note">
+      <img src="src/cam2.png" class="camera">
+    </div>
+
+    <b class="badge" id="count">+0</b>
+    <span class="shape shape--blue-left"></span>
+  </header>
+
+  <div class="tape-wrap">
+    <section class="tape" aria-label="Introduction">
+      <p>Tous les moments qu’on a gardés. Touche une photo pour la voir en grand.</p>
+    </section>
+  </div>
+
+  <div class="name-row">
+    <span class="name-tag">Photos</span>
+  </div>
+
+  <section class="grid-paper box">
+    <ul class="gallery" id="gallery"></ul>
+  </section>
+
+  <dialog id="viewer" aria-labelledby="v-title">
+    <div class="sheet-wrap">
+      <article class="sheet">
+        <header>
+          <div>
+            <h2 id="v-title"></h2>
+            <p class="v-date" id="v-date"></p>
+          </div>
+          <button class="close" id="close" aria-label="Fermer">&times;</button>
+        </header>
+        <figure class="v-photo"><img id="v-img" alt=""></figure>
+        <footer>
+          <button class="nav" id="prev">Previous</button>
+          <span id="v-pos"></span>
+          <button class="nav" id="next">Next</button>
+        </footer>
+      </article>
+    </div>
+  </dialog>
+
+</main>
+
+<script src="script/Message.js"></script>
+<script>
+  const gallery = document.getElementById("gallery");
+  const viewer = document.getElementById("viewer");
+  const img = document.getElementById("v-img");
+  let current = 0;
+
+  const titleOf = (p, i) => p.caption || `Photo ${i + 1}`;
+
+  PHOTOS.forEach((p, i) => {
+    const li = document.createElement("li");
+    const b = document.createElement("button");
+    b.className = "photo";
+    b.setAttribute("aria-label", titleOf(p, i));
+
+    const pic = document.createElement("img");
+    pic.src = p.src; pic.alt = ""; pic.loading = "lazy";
+    pic.onerror = () => pic.remove();            // photo absente : il reste le cadre gris numéroté
+    const frame = document.createElement("span");
+    frame.className = "frame";
+    frame.dataset.n = i + 1;
+    frame.appendChild(pic);
+
+    const cap = document.createElement("span");
+    cap.className = "cap";
+    cap.textContent = p.caption;
+
+    b.append(frame, cap);
+    b.addEventListener("click", () => show(i));
+    li.appendChild(b);
+    gallery.appendChild(li);
+  });
+
+  document.getElementById("count").textContent = "+" + PHOTOS.length;
+
+  function show(i) {
+    current = Math.min(Math.max(i, 0), PHOTOS.length - 1);
+    const p = PHOTOS[current];
+    document.getElementById("v-title").textContent = titleOf(p, current);
+    document.getElementById("v-date").textContent = p.date;
+    img.src = p.src;
+    img.alt = titleOf(p, current);
+    document.getElementById("v-pos").textContent = `${current + 1} / ${PHOTOS.length}`;
+    document.getElementById("prev").disabled = current === 0;
+    document.getElementById("next").disabled = current === PHOTOS.length - 1;
+    if (!viewer.open) viewer.showModal();
+  }
+
+  document.getElementById("close").addEventListener("click", () => viewer.close());
+  document.getElementById("prev").addEventListener("click", () => show(current - 1));
+  document.getElementById("next").addEventListener("click", () => show(current + 1));
+  viewer.addEventListener("click", e => { if (e.target === viewer) viewer.close(); });
+  viewer.addEventListener("keydown", e => {
+    if (e.key === "ArrowLeft") show(current - 1);
+    if (e.key === "ArrowRight") show(current + 1);
+  });
+  let startX = null;
+  viewer.addEventListener("touchstart", e => { startX = e.touches[0].clientX; }, { passive: true });
+  viewer.addEventListener("touchend", e => {
+    if (startX === null) return;
+    const dx = e.changedTouches[0].clientX - startX;
+    if (Math.abs(dx) > 60) show(current + (dx < 0 ? 1 : -1));
+    startX = null;
+  });
+</script>
+</body>
+</html>

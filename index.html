@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Locked screen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bangers&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style/home.css">
+</head>
+
+<body>
+    <!-- fond : BIRTHDAY en contour + HAPPY orange -->
+    <div class="bg" aria-hidden="true">
+    </div>
+    <div class="dots"></div>
+    <div class="grain"></div>
+    <!--<div class="flash" id="flash"></div>-->
+
+    <main id="stage">
+        <div class="rays"></div>
+        <div class="rays r2"></div>
+        <!--<div class="halo"></div>-->
+
+        <div class="avatar"><img src="src/Cartoon3.png" alt="Rary, bras ouverts"></div>
+        <div class="panel">
+            <h1>Si t'es la personne à qui je pense</h1>
+            <button class="confirm" id="confirm" type="button">Tape here</button>
+        </div>
+        <div class="sfx" id="sfx">YES!</div>
+    </main>
+
+    <dialog id="msgwin" aria-labelledby="msgwin-title">
+        <div class="win">
+            <header class="win-bar">
+                <h2 id="msgwin-title">Message</h2>
+            </header>
+
+            <article class="win-read">
+                <p class="win-to"><span></span><span id="skip-hint"></span></p>
+                <div class="win-text" id="win-text" tabindex="0" aria-live="off"></div>
+            </article>
+
+            <form class="pass" id="pass" autocomplete="off" hidden>
+                <label for="pwd">Entre le mot de passe :)</label>
+                <input id="pwd" type="password" autocapitalize="none" autocorrect="off" spellcheck="false" aria-describedby="msg">
+                <button type="submit">GO !</button>
+                <p class="msg" id="msg" role="status" aria-live="polite"></p>
+            </form>
+        </div>
+    </dialog>
+
+    <script src="script/home.js"></script>
+</body>
+
+</html>
