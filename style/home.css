@@ -23,9 +23,14 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100% }
 html, body { height: 100svh }
 
 body {
+  position: fixed;             /* verrouille la page à l'écran */
+  inset: 0;
+  height: 100%;
   background: var(--red);
   overflow: hidden;
-  position: relative;
+  overflow: clip;              /* coupe tout ce qui dépasse (rayons) */
+  overscroll-behavior: none;
+  touch-action: none;          /* le doigt ne fait plus glisser la page */
   display: grid;
   place-items: center;
   font-family: Anton, Impact, sans-serif;
