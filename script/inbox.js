@@ -3,13 +3,15 @@
       {
       title: "Juste un petit mot",
       date :"",
-      text: `Je sais que c'est un peu idiot, j'agis comme un imbécile, un fou tout ce que tu veux en faisant comme si ça ne m'est jamais arrivé un jour de tomber amoureux comme ça, j'en suis bien conscient que celà peut bien être que passagère et que ça peut se finir un jour et tout, mais c'est le choix que je voudrais faire.
+      text: `Je sais que c'est un peu idiot, j'agis comme un imbécile, un fou tout ce que tu veux en faisant comme si ça ne m'était jamais arrivé de tomber amoureux comme ça, j'en suis bien conscient que celà peut bien être que passagère et que ça peut se finir un jour et tout, mais c'est le choix que je voudrais faire.
 
       Like the way t'es constament dans ma tête et tout, une pensée de toi suffit à me faire sourire durant des mois, j'ai envie que ça reste comme ça, que ce soit toi qui continue à me procurer ce sentiment... et qu'à l'inverse je veux être celui qui te fera ressentir la même chose, je veux être là pour toi.
 
       j'ai envie que tu sois la dernière, j'ai envie que tu sois celle avec qui je vais choisir de commencer ma vie, et aussi celle avec qui je veux choisir de rester à la fin
       
-      Mais biensûr t'as aussi ton mot à dire, c'est pas seulement mon choix.. en tout cas même si tu refusais, je comprendrai et je l'accepterai`
+      Mais biensûr t'as aussi ton mot à dire, c'est pas seulement mon choix.. en tout cas même si tu refusais, je comprendrai et je l'accepterai 
+      
+      Btw temps que je continuerai de faire battre ce coeur dans ce site, cela veut dire que je continue de t'aimer... donc sois pas étonnée que ça ne s'arrête jamais, ce coeur qui bat est la représentation en lui même de mon coeur et de l'amour que j'ai pour toi... je vais quand même le dire du coup, c'est pour toi que mon coeur bat`
       }
     ];
   const msgs = INBOX_MESSAGES;
