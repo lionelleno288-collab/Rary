@@ -18,13 +18,6 @@
 @media (hover: hover) {
   .back:hover {
     animation: sp-jit .18s steps(2) infinite;
-    box-shadow: 4px 4px 0 var(--magenta), 0 0 18px rgba(255, 46, 147, .7);
-  }
-}
-
-@media (hover: hover) {
-  .back:hover {
-    animation: sp-jit .18s steps(2) infinite;
     transform: rotate(-4deg) scale(1.12);
   }
   .back:hover img {
@@ -67,26 +60,15 @@
   clip-path: polygon(0 26px, 30% 6px, 60% 34px, 100% 0, 100% 100%, 0 100%);
 }
 
-/* ---------- CARTE : collée comme une photo ---------- */
-.map-frame {
-  position: relative;
-  padding: 8px;
-  background: #fff;
-  border: 1px solid var(--ink);
-  box-shadow: 5px 6px 0 var(--ink);
-  transform: rotate(-.6deg);
+/* ---------- CARTE : dessin PNG libre, sans cadre ---------- */
+/* La hauteur vient du JS (même proportions que ton image) */
+#map {
+  width: 100%;
+  background: transparent;
+  border: 0; box-shadow: none;
+  z-index: 0;
 }
-.map-frame::before {
-  content: "";
-  position: absolute; z-index: 1000; top: -11px; left: 50%;
-  width: 80px; height: 22px; margin-left: -40px;
-  background: radial-gradient(rgba(0,0,0,.18) 1px, transparent 1.2px) 0 0 / 4px 4px, var(--yellow);
-  transform: rotate(-3deg);
-  pointer-events: none;
-}
-#map { height: 340px; border: 1px solid var(--ink); background: #e6e6e6; z-index: 0; }
-.leaflet-tile-pane { filter: grayscale(.45) contrast(1.05); }   /* fond de carte plus discret */
-.leaflet-container { font-family: var(--font); }
+.leaflet-container { background: transparent; outline: 0; font-family: var(--font); }
 
 /* épingle rose */
 .pin {

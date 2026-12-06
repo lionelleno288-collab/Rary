@@ -26,10 +26,9 @@
   </div>
 
   <section class="grid-paper box">
-    <div class="map-frame"><div id="map" role="application" aria-label="Carte"></div></div>
+    <div id="map" role="application" aria-label="Carte"></div>
 
     <div class="tools">
-      <button class="nav" id="locate" type="button">Ma position</button>
       <p class="hint"><b id="count2">0</b> lieux enregistrés</p>
     </div>
 
@@ -64,34 +63,55 @@
 
 <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
-  const KEY = "rary-places";
+  const KEY = "rary-places-gta";
   const list = document.getElementById("places");
   const dlg = document.getElementById("viewer");
+  const mapEl = document.getElementById("map");
   const markers = {};
   let places = [];
   let pending = null, temp = null;
 
-  // ★ Lieu fixe, toujours affiché (change le nom et la note ici)
+  // ★ Ton dessin : chemin + taille réelle en pixels (à adapter)
+  const IMG = "src/";
+  const W = 4000, H = 3000;
+  const bounds = [[0, 0], [H, W]];
+
+  // ★ Lieu fixe, en pixels de l'image
+  // lat = H - (position verticale depuis le HAUT dans Photoshop)
+  // lng = position horizontale depuis la GAUCHE dans Photoshop
   const FIXED = {
     id: "fixe",
     name: "Notre lieu",
     note: "",
     date: "",
-    lat: -21.45560114644196,
-    lng: 47.08190839838907,
+    lat: H - 800,
+    lng: 1200,
     fixed: true
   };
 
   try { places = JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) {}
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(places)); } catch (e) {} };
 
-  // Carte centrée sur le lieu fixe
-  const map = L.map("map").setView([FIXED.lat, FIXED.lng], 17);
-  // Fond de carte CARTO (données OpenStreetMap) : fonctionne aussi en ouvrant le fichier directement
-  L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {
-    subdomains: "abcd", maxZoom: 19,
-    attribution: "© OpenStreetMap © CARTO"
-  }).addTo(map);
+  // Le conteneur prend exactement les proportions du dessin
+  mapEl.style.aspectRatio = W + " / " + H;
+
+  const map = L.map("map", {
+    crs: L.CRS.Simple,
+    minZoom: -10,
+    maxZoom: 1,
+    zoomSnap: 0.25,
+    maxBoundsViscosity: 1,
+    attributionControl: false
+  });
+  L.imageOverlay(IMG, bounds).addTo(map);
+  map.fitBounds(bounds);
+  map.setMinZoom(map.getZoom());   // on ne peut pas dézoomer plus que le dessin entier
+  map.setMaxBounds(bounds);
+
+  window.addEventListener("resize", () => {
+    map.invalidateSize();
+    map.setMinZoom(map.getBoundsZoom(bounds));
+  });
 
   const pin = L.divIcon({ className: "", html: '<span class="pin"></span>', iconSize: [26, 26], iconAnchor: [13, 26], popupAnchor: [0, -28] });
 
@@ -117,8 +137,8 @@
       b.querySelector(".title").textContent = p.name;
       b.querySelector(".note").textContent = [p.note, p.date].filter(Boolean).join(" · ");
       b.addEventListener("click", () => {
-        document.getElementById("map").scrollIntoView({ behavior: "smooth", block: "center" });
-        map.flyTo([p.lat, p.lng], 17);
+        mapEl.scrollIntoView({ behavior: "smooth", block: "center" });
+        map.flyTo([p.lat, p.lng], 0);
         markers[p.id].openPopup();
       });
       li.append(b);
@@ -176,15 +196,6 @@
   document.getElementById("close").addEventListener("click", () => dlg.close());
   document.getElementById("cancel").addEventListener("click", () => dlg.close());
   dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
-
-  // ma position
-  let me = null;
-  document.getElementById("locate").addEventListener("click", () => map.locate({ setView: true, maxZoom: 16 }));
-  map.on("locationfound", e => {
-    if (me) me.remove();
-    me = L.circleMarker(e.latlng, { radius: 8, color: "#141414", weight: 2, fillColor: "#1b5cf0", fillOpacity: 1 }).addTo(map);
-  });
-  map.on("locationerror", () => alert("Position indisponible : vérifie l’autorisation de localisation."));
 </script>
 </body>
 </html>
