@@ -1,7 +1,7 @@
 (function () {
   /* ====== RÉGLAGES ====== */
   var NEXT = 'home.html';        // page suivante
-  var HASH = 483224514959069;   // empreinte du mot de passe (actuellement : "rary")
+  var HASH = 483224514959069;   // empreinte du mot de passe
   /* Pour changer le mot de passe : ouvre la console du navigateur (F12) sur cette page et tape
      h('tonmotdepasse') en minuscules, puis colle le nombre obtenu dans HASH ci-dessus. */
 
@@ -127,5 +127,5 @@
       pwd.select();
     }
   });
-  var hints = ['Raté... réessaie ;)', 'Pas encore ! Pense à nous deux...', 'Hmm, ce n\'est pas ça xD'];
+  var hints = ['Raté... réessaie ;)', 'Pas encore ça , NON!...', 'Hmm, ce n\'est pas ça xD'];
 })();

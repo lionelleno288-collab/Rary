@@ -11,7 +11,7 @@
       
       Mais biensûr t'as aussi ton mot à dire, c'est pas seulement mon choix.. en tout cas même si tu refusais, je comprendrai et je l'accepterai 
       
-      Btw temps que je continuerai de faire battre ce coeur dans ce site, cela veut dire que je continue de t'aimer... donc sois pas étonnée que ça ne s'arrête jamais, ce coeur qui bat est la représentation en lui même de mon coeur et de l'amour que j'ai pour toi... je vais quand même le dire du coup, c'est pour toi que mon coeur bat`
+      Btw temps que je continuerai de faire battre ce coeur dans ce site cela veut dire que je continue de t'aimer... ce coeur qui bat est la représentation en lui même de mon coeur et de l'amour que j'ai pour toi... temps que je vivrais et temps que je t'aimerai il continuera de battre`
       }
     ];
   const msgs = INBOX_MESSAGES;
