@@ -158,7 +158,6 @@
     radial-gradient(rgba(0,0,0,.16) 1px, transparent 1.2px) 0 0 / 4px 4px,
     var(--yellow);
   border: 0;
-  clip-path: var(--jagged);
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
 }
