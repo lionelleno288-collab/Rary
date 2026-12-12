@@ -6,7 +6,6 @@
 .top { 
   position: relative; 
   height: 175px;
-  background-image: ;
  }
 .back {
   position: absolute; left: 12px; top: 14px; z-index: 2;
@@ -56,9 +55,22 @@
   position: absolute; right: -30px; top: 10px; scale: 25%;
   width: 250px; margin: 0; line-height: 0; z-index: 1;
 }
+.note2 {
+  position: absolute; right: 90px; top: 10px; scale: 15%;
+  width: 250px; margin: 0; line-height: 0; z-index: 1;
+}
 .note {
   position: absolute; left: 220px; top: -90px; scale: 25%;
   width: 250px; margin: 0; z-index: 2;
+}
+
+.feu {
+  position: absolute; right: 40px; top: -20px; scale: 50%;
+  width: 250px; margin: 0; line-height: 0; z-index: 3;
+}
+.helmet {
+  position: absolute; right: -85px; top: 20px; scale: 26%;
+  width: 250px; margin: 0; line-height: 0; z-index: 0;
 }
 .piano {
   z-index: 0;

@@ -24,3 +24,19 @@ PHOTOS[2].caption = "J'ai trop envie de voir ce sourire en boucle.. j'ai toujour
 PHOTOS[3].src =`src/ending.png`;
 PHOTOS[3].date = "28 juillet 2026";
 PHOTOS[3].caption = "C'était la couverture de la playlist privé sur spotify.. de base ct pour te déclarer mes sentiments et en te donnant la veste pour qu'après tu captes qu'il s'agit de toi.. mais changement de programme je viens de compliquer les choses avec 2 autres idées mdrr";
+
+PHOTOS[4].src =`src/cap1.jpg`;
+PHOTOS[4].date = "1 Aout 2026";
+PHOTOS[4].caption = "Ce jour là je ne m'ennuyais vraiment pas, bon on était en plein examen je pense mais tout roule... je suis content en tout cas d'avoir passé du temps dessus, et je suis fier de ce que ça a donné... je ne l'ai terminé que novembre je pense Lol";
+
+PHOTOS[5].src =`src/cap2.jpg`;
+PHOTOS[5].date = "26 juillet 2026";
+PHOTOS[5].caption = "Tu vas me traiter de fou mais ce filtre m'a fait sourire bêtement ce jour là mdrr, je m'imaginais une scène où c'était réel";
+
+PHOTOS[6].src =`src/cap3.jpg`;
+PHOTOS[6].date = "20 juillet 2026";
+PHOTOS[6].caption = "Là c'est sûr tu vas me traiter de fou";
+
+PHOTOS[7].src =`src/cap4.jpg`;
+PHOTOS[7].date = "19 juillet 2026";
+PHOTOS[7].caption = "C'est le filtre dont je t'ai parlé dans les notes spotify, là où y a GOLDEN HOUR de JVKE.. d'ailleurs c'est un peu la raison pourquoi je me suis mis à écouter ses chansons, je t'avoue que JVKE je ne l'ai découvert qu'à ce moment là.";
