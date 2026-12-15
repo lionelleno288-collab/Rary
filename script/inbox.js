@@ -2,18 +2,27 @@
     const INBOX_MESSAGES = [
       {
       title: "Juste un petit mot",
-      date :"",
+      date :"02/12/2026",
       text: `Je sais que c'est un peu idiot, j'agis comme un imbécile, un fou tout ce que tu veux en faisant comme si ça ne m'était jamais arrivé de tomber amoureux comme ça, j'en suis bien conscient que celà peut bien être que passagère et que ça peut se finir un jour et tout, mais c'est le choix que je voudrais faire.
 
       Like the way t'es constament dans ma tête et tout, une pensée de toi suffit à me faire sourire durant des mois, j'ai envie que ça reste comme ça, que ce soit toi qui continue à me procurer ce sentiment... et qu'à l'inverse je veux être celui qui te fera ressentir la même chose, je veux être là pour toi.
 
       j'ai envie que tu sois la dernière, j'ai envie que tu sois celle avec qui je vais choisir de commencer ma vie, et aussi celle avec qui je veux choisir de rester à la fin
       
-      Mais biensûr t'as aussi ton mot à dire, c'est pas seulement mon choix.. en tout cas même si tu refusais, je comprendrai et je l'accepterai 
-      
-      Btw temps que je continuerai de faire battre ce coeur dans ce site cela veut dire que je continue de t'aimer... ce coeur qui bat est la représentation en lui même de mon coeur et de l'amour que j'ai pour toi... temps que je vivrais et temps que je t'aimerai il continuera de battre`
-      }
+      Mais biensûr t'as aussi ton mot à dire, c'est pas seulement mon choix.. en tout cas même si tu refusais, je comprendrai et je l'accepterai`
+      },
+      {
+      title: "...",
+      date: "13/12/2026",
+      text: `Dans tout les cas moi aussi je tiens beaucoup à notre amitié et je ne veux perdre ça pour rien au monde.. et t'es pas du tout une mauvaise amie, je pense que c'est plus tôt moi qui le suis... Tu sais je me met à ta place et je t'avoue à quel point ça peut être terrifiant ce que je fais, voir même ça fait paniquer zany e, mais pour moi c'est évident que c'est toi que j'aime et c'est pour ça que je fais tout ça... maybe toi t'es attachée à quelqu'un d'autre de la même manière que moi avec toi, après tout chacun a son histoire, et ne t'en fais pas je n'attends rien et je n'exiges rien de toi en retour... enfin je mentirai si vraiment c'était le cas parceque tout mon être voudrait être avec toi et voudrait rester à tes côtés tu vois... mais voilà, ça c'est juste pour exprimer tout ce que j'ai dans le coeur car comme je te le disais, tu comptes énormement pour moi..`
+    },
+      {
+      title: "btw",
+      date: "05/12/2026",
+      text: `Temps que je continuerai de faire battre ce coeur dans ce site cela veut dire que je continue de t'aimer... ce coeur qui bat est la représentation en lui même de mon coeur et de l'amour que j'ai pour toi... donc temps que je t'aimerai il continuera de battre ainsi, et je sens qu'il va continuer comme ça un pendant un très très très long moment`
+    }
     ];
+    
   const msgs = INBOX_MESSAGES;
   const KEY = "gift-read";
   const dlg   = document.getElementById("inbox");
