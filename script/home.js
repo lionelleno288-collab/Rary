@@ -40,7 +40,7 @@
   var MESSAGE = [
     "Du coup bienvenu, Rary :)",
     "Joyeux anniversaire, I wish you the best, vraiment tout ce qui peut être bien comme la réussite, le bonheur, et beaucoup d'amour car tu le mérites vraiment.",
-    "De base j'avais pas prévu de te donner ce lien d'aussi tôt mais je me dis que peut être que oui ihany jsp. Enfin bref du coup voilà mon site journal que j'utilise depuis un bon bout de temps pour m'exprimer sur messentiments pour toi, je te le donne enfaite parce qu'en vrai j'aime pas trop ce silence entre nous, on va pouvoir se revoir que dans quelques mois et je veux pas qu'on s'éloigne d'avantage toi et moi pendant ce temps, parce que entre temps il se pourrait qu'il se passe plusieurs trucs tu vois. Donc au moins au lieu de donner autant de distance j'ai envie d'au moins être claire avec toi sur ce que je ressens tu vois..",
+    "De base j'avais pas prévu de te donner ce lien d'aussi tôt mais je me dis que peut être que oui ihany jsp. Enfin bref du coup voilà mon site journal que j'utilise depuis un bon bout de temps pour m'exprimer sur les sentiments que j'ai pour toi, je te le donne enfaite parce qu'en vrai j'aime pas trop ce silence entre nous, on va pouvoir se revoir que dans quelques mois et je veux pas qu'on s'éloigne d'avantage toi et moi pendant ce temps, parce que entre temps il se pourrait qu'il se passe plusieurs trucs tu vois. Donc au moins au lieu de donner autant de distance j'ai envie d'au moins être claire avec toi sur ce que je ressens tu vois..",
     "Donc voilà, en attendant le jour où on va se revoir, tu sauras au moins l'existence de ce turc.. JOYEUX ANNIVERSAIRE CHAMPIONNE"
   ];
 
