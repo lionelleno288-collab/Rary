@@ -1,5 +1,5 @@
 // Nombre de photos dans la galerie (change ce chiffre : 24, 40, 100...)
-const COUNT = 30;
+const COUNT = 15;
 
 // Les photos sont attendues dans images/photos/ sous les noms 01.jpg, 02.jpg, 03.jpg...
 const PHOTOS = Array.from({ length: COUNT }, (_, i) => ({
@@ -27,7 +27,7 @@ PHOTOS[3].caption = "C'était la couverture de la playlist privé sur spotify.. 
 
 PHOTOS[4].src =`src/cap1.jpg`;
 PHOTOS[4].date = "1 Aout 2026";
-PHOTOS[4].caption = "Ce jour là je ne m'ennuyais vraiment pas, bon on était en plein examen je pense mais tout roule... je suis content en tout cas d'avoir passé du temps dessus, et je suis fier de ce que ça a donné... je ne l'ai terminé que novembre je pense Lol";
+PHOTOS[4].caption = "Ce jour là je ne pouvais vraiment pas m'ennuyer, bon on était en plein examen je pense mais tout roule... je suis content en tout cas d'avoir passé du temps dessus, et je suis fier de ce que ça a donné.. je ne l'ai terminé qu'en novembre je pense Lol";
 
 PHOTOS[5].src =`src/cap2.jpg`;
 PHOTOS[5].date = "26 juillet 2026";
@@ -41,9 +41,9 @@ PHOTOS[7].src =`src/cap4.jpg`;
 PHOTOS[7].date = "19 juillet 2026";
 PHOTOS[7].caption = "C'est le filtre dont je t'ai parlé dans les notes spotify, là où y a GOLDEN HOUR de JVKE.. d'ailleurs c'est un peu la raison pourquoi je me suis mis à écouter ses chansons, je t'avoue que JVKE je ne l'ai découvert qu'à ce moment là.";
 
-PHOTOS[9].src =`src/cap6.jpg`;
-PHOTOS[9].date = "Y a 10 mois mdrr";
-PHOTOS[9].caption = "Notre première flamme hehe";
+PHOTOS[8].src =`src/cap9.jpg`;
+PHOTOS[8].date = "Y a 10 mois mdrr";
+PHOTOS[8].caption = "Notre première flamme hehe";
 
 PHOTOS[9].src =`src/cap7.jpg`;
 PHOTOS[9].date = "02/12/2026";

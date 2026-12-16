@@ -94,6 +94,12 @@
   position: absolute;
   transform: rotate(-10deg);
 }
+.note3 {
+  scale: 25%;
+  left: -54px;
+  top: 150px;
+  width: 250px; margin: 0; line-height: 0;
+}
 
 .hands {
   z-index: 1;
