@@ -166,7 +166,7 @@ body {
   font-size: 56px; font-weight: 900; font-style: italic;
   letter-spacing: -2px;
   color: var(--pink);
-  text-shadow: 3px 3px 0 var(--blue);
+  text-shadow: 3px 3px 0 var(--yellow);
   transform: scaleY(1.25);
   transform-origin: top left;
 }
@@ -267,3 +267,71 @@ body {
 .tape-wrap { margin: 0 8px; position: relative; filter: drop-shadow(6px 8px 0 var(--ink)); }
 .tape-wrap .mess { margin: 0; box-shadow: none; transform: rotate(-5deg); top: 125px;}
 .logo-rary{ z-index: 2; top: 300px; left: 120px;}
+
+.tape-wrap2 { position: relative; z-index: 3; top: 10px; }
+.tape-wrap2 { margin: 0 8px; position: relative; filter: drop-shadow(6px 8px 0 var(--ink)); }
+.tape-wrap2 .mess2 { margin: 0; box-shadow: none; transform: rotate(-5deg); top: 110px; left: 130px;}
+
+.mess2 {
+  
+  position: relative;
+  padding: 14px;
+  width: 150px;
+  height: 40px;
+  background:
+    radial-gradient(rgba(0,0,0,.18) 1px, transparent 1.2px) 0 0 / 4px 4px,
+    #0caafa;
+  box-shadow: 0 8px 0 var(--ink);
+}
+.mess2 p {
+  font-size: 15px;
+  line-height: 1.35;
+  font-style: italic;
+  font-weight: 600;
+  color: var(--paper);
+}
+
+.tape-wrap3 { position: relative; z-index: 2; top: 10px; }
+.tape-wrap3 { margin: 0 8px; position: relative; filter: drop-shadow(6px 8px 0 var(--ink)); }
+.tape-wrap3 .mess3 { margin: 0; box-shadow: none; transform: rotate(-5deg); top: 106px; left: 190px;}
+
+.mess3 {
+  
+  position: relative;
+  padding: 15px;
+  width: 100px;
+  height: 40px;
+  background:
+    radial-gradient(rgba(0,0,0,.18) 1px, transparent 1.2px) 0 0 / 4px 4px,
+    var(--yellow);
+  box-shadow: 0 8px 0 var(--ink);
+}
+.mess3 p {
+  font-size: 15px;
+  line-height: 1.35;
+  font-style: italic;
+  font-weight: 600;
+}
+
+.tape-wrap4 { position: relative; z-index: 2; top: 10px; }
+.tape-wrap4 { margin: 0 8px; position: relative; filter: drop-shadow(6px 8px 0 var(--ink)); }
+.tape-wrap4 .mess4 { margin: 0; box-shadow: none; transform: rotate(-5deg); top: 250px; left: 300px;}
+
+.mess4 {
+  
+  position: relative;
+  padding: 14px;
+  width: 110px;
+  height: 40px;
+  background:
+    radial-gradient(rgba(0,0,0,.18) 1px, transparent 1.2px) 0 0 / 4px 4px,
+    var(--pink);
+  box-shadow: 0 8px 0 var(--ink);
+}
+.mess4 p {
+  font-size: 15px;
+  line-height: 1.35;
+  font-style: italic;
+  font-weight: 600;
+  color: var(--paper);
+}

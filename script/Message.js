@@ -40,3 +40,19 @@ PHOTOS[6].caption = "Là c'est sûr tu vas me traiter de fou";
 PHOTOS[7].src =`src/cap4.jpg`;
 PHOTOS[7].date = "19 juillet 2026";
 PHOTOS[7].caption = "C'est le filtre dont je t'ai parlé dans les notes spotify, là où y a GOLDEN HOUR de JVKE.. d'ailleurs c'est un peu la raison pourquoi je me suis mis à écouter ses chansons, je t'avoue que JVKE je ne l'ai découvert qu'à ce moment là.";
+
+PHOTOS[9].src =`src/cap6.jpg`;
+PHOTOS[9].date = "Y a 10 mois mdrr";
+PHOTOS[9].caption = "Notre première flamme hehe";
+
+PHOTOS[9].src =`src/cap7.jpg`;
+PHOTOS[9].date = "02/12/2026";
+PHOTOS[9].caption = "Tu sais quand j'ai regardé mes wrapped spotify j'étais sûr que ce serait des sons en rapport avec toi qui allaient sortir sur.. It will rain surtout et Always, je pense pour Always on a tous les deux été dans le same vibe mais pas pour les mêmes personnes.. genre réciproquement qw";
+
+PHOTOS[10].src =`src/cap10.jpg`;
+PHOTOS[10].date = "02/12/2026";
+PHOTOS[10].caption = "J'ai créer la playlist qu'en juillet du coup qui a pulvérisé mes 57 autres playlist cette année mdrr... En septembre là c'était quand t'as commencé à être distante, je pense c'est à ce moment là que j'ai commencé à de plus en plus comprendre que t'étais importante à mes yeux, aussi que j'ai commencé à me dire que ouais je suis vraiment amoureux du coup";
+
+PHOTOS[11].src =`src/cap11.jpg`;
+PHOTOS[11].date = "06/12/2026";
+PHOTOS[11].caption = "Ce jour là j'ai remplacé la couverture quand j'ai fait ma story.. je pense mes amis privés.. spécialement mes amis très très proche comme Fifa, Megan, Lohan, Tiavina, Loïsza, Valisoa, Fanou, Dilan sont déjà tous au courrant. Mais je l'ai quand même changé pour que ça soit pas gênant pour toi. Mais à la place j'ai mis l'illustration de tes lèvres dessus pardon ! c'est que c'est tellement beau pour en faire sa couverture 😭";

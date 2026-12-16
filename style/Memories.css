@@ -88,6 +88,21 @@
   top: -85px;
   transform: rotate(-10deg);
 }
+.note3 {
+  z-index: 4;
+  bottom: -150px;
+  position: absolute;
+  transform: rotate(-10deg);
+}
+
+.hands {
+  z-index: 1;
+  scale: 15%;
+  position: absolute;
+  right: -800px;
+  top: -60px;
+  transform: rotate(-10deg);
+}
 
 .logo img { display: block; width: 100%; height: auto; scale: 90%; }
 
