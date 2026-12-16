@@ -335,3 +335,20 @@ body {
   font-weight: 600;
   color: var(--paper);
 }
+
+@keyframes float {
+  0%, 100% { translate: 0 0;     rotate: 0deg; }
+  50%      { translate: 0 -8px;  rotate: 1.5deg; }
+}
+
+.tape-wrap .mess,
+.tape-wrap2 .mess2,
+.tape-wrap3 .mess3,
+.tape-wrap4 .mess4 {
+  animation: float 3s ease-in-out infinite;
+}
+
+/*décale chaque bandeau pr pas faire bouger tous en même temps */
+.tape-wrap2 .mess2 { animation-duration: 3.6s; animation-delay: -1s; }
+.tape-wrap3 .mess3 { animation-duration: 2.8s; animation-delay: -2s; }
+.tape-wrap4 .mess4 { animation-duration: 3.3s; animation-delay: -0.5s; }
