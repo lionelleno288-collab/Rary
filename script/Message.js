@@ -57,11 +57,11 @@ PHOTOS[11].src =`src/cap11.jpg`;
 PHOTOS[11].date = "06/12/2026";
 PHOTOS[11].caption = "Ce jour là j'ai remplacé la couverture quand j'ai fait ma story.. je pense mes amis privés.. spécialement mes amis très très proche comme Fifa, Megan, Lohan, Tiavina, Loïsza, Valisoa, Fanou, Dilan sont déjà tous au courrant. Mais je l'ai quand même changé pour que ça soit pas gênant pour toi. Mais à la place j'ai mis l'illustration de tes lèvres dessus pardon ! c'est que c'est tellement beau pour en faire sa couverture 😭";
 
-PHOTOS[12].src =`src/cap12.jpg`;
+PHOTOS[12].src =`src/Cap12.jpg`;
 PHOTOS[12].date = "25 Septembre 2026";
 PHOTOS[12].caption = "Pour prendre l'air des fois pendant mes jogging je passe souvent ici, et ça me rapelle tout le temps le jour où on y est allé ensemble mdrr, dès fois j'avais envie que toi sois là pour qu'on parle de tout et n'importe quoi comme l'autre jour... à croire que si je me suis attaché à cet endroit c'est dû à ce souvenir";
 
-PHOTOS[13].src =`src/capX.jpg`;
+PHOTOS[13].src =`src/cap16.jpg`;
 PHOTOS[13].date = "07 septembre";
 PHOTOS[13].caption = "Tu sais ma meilleure amie t'adore déjà.. j'aimerai bien que vous vous fassiez connaissance un jour, vous allez bien vous entendre";
 
