@@ -73,6 +73,6 @@ PHOTOS[15].src =`src/cap14.png`;
 PHOTOS[15].date = "septembre";
 PHOTOS[15].caption = "J'ai fait saignier les oreilles de tout le monde avec ce son je me souviens... même moi j'écoute pas trop du James Artur mais voilà j'ai trop été dans le vibe, après tout le monde s'est mis à l'écouter en boucle aussi à cause de moi mdrrrr";
 
-PHOTOS[16].src =`src/capXX.png`;
+PHOTOS[16].src =`src/CapXX.png`;
 PHOTOS[16].date = "16 octobre 2026";
 PHOTOS[16].caption = "Du coup le 16 octobre.. au début l'idée c'était comme ça(Je sais mikorotana be), avec Fanou qui m'a aidée pour la direction artistique du site franchement.. en tout cas ça lui a bien plu l'idée de m'aider pour réaliser ça, elle était très contente même...après c'était pour me remonter le morale en faisant des trucs créatifs aussi.. en tout cas à chaque progrès on hurlait de joie.. ";
