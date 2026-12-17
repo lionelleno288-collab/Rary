@@ -1,11 +1,11 @@
 // Nombre de photos dans la galerie (change ce chiffre : 24, 40, 100...)
-const COUNT = 15;
+const COUNT = 18;
 
 // Les photos sont attendues dans images/photos/ sous les noms 01.jpg, 02.jpg, 03.jpg...
 const PHOTOS = Array.from({ length: COUNT }, (_, i) => ({
   src: `images/${String(i + 1).padStart(2, "0")}.jpg`,
-  caption: "",   // légende 
-  date: ""       // date 
+  caption: "",   
+  date: ""       
 }));
 
 
@@ -42,8 +42,8 @@ PHOTOS[7].date = "19 juillet 2026";
 PHOTOS[7].caption = "C'est le filtre dont je t'ai parlé dans les notes spotify, là où y a GOLDEN HOUR de JVKE.. d'ailleurs c'est un peu la raison pourquoi je me suis mis à écouter ses chansons, je t'avoue que JVKE je ne l'ai découvert qu'à ce moment là.";
 
 PHOTOS[8].src =`src/cap9.jpg`;
-PHOTOS[8].date = "Y a 10 mois mdrr";
-PHOTOS[8].caption = "Notre première flamme hehe";
+PHOTOS[8].date = "02 Mars 2026";
+PHOTOS[8].caption = "Notre première flamme 🔥heheee";
 
 PHOTOS[9].src =`src/cap7.jpg`;
 PHOTOS[9].date = "02/12/2026";
@@ -56,3 +56,23 @@ PHOTOS[10].caption = "J'ai créer la playlist qu'en juillet du coup qui a pulvé
 PHOTOS[11].src =`src/cap11.jpg`;
 PHOTOS[11].date = "06/12/2026";
 PHOTOS[11].caption = "Ce jour là j'ai remplacé la couverture quand j'ai fait ma story.. je pense mes amis privés.. spécialement mes amis très très proche comme Fifa, Megan, Lohan, Tiavina, Loïsza, Valisoa, Fanou, Dilan sont déjà tous au courrant. Mais je l'ai quand même changé pour que ça soit pas gênant pour toi. Mais à la place j'ai mis l'illustration de tes lèvres dessus pardon ! c'est que c'est tellement beau pour en faire sa couverture 😭";
+
+PHOTOS[12].src =`src/cap12.jpg`;
+PHOTOS[12].date = "25 Septembre 2026";
+PHOTOS[12].caption = "Pour prendre l'air des fois pendant mes jogging je passe souvent ici, et ça me rapelle tout le temps le jour où on y est allé ensemble mdrr, dès fois j'avais envie que toi sois là pour qu'on parle de tout et n'importe quoi comme l'autre jour... à croire que si je me suis attaché à cet endroit c'est dû à ce souvenir";
+
+PHOTOS[13].src =`src/cap6.jpg`;
+PHOTOS[13].date = "07 septembre";
+PHOTOS[13].caption = "Tu sais ma meilleure amie t'adore déjà.. j'aimerai bien que vous vous fassiez connaissance un jour, vous allez bien vous entendre";
+
+PHOTOS[14].src =`src/cap13.jpg`;
+PHOTOS[14].date = "18 Novembre 2026";
+PHOTOS[14].caption = "Je n'ai jamais su les admirer à leurs juste valeur.. tes yeux et ton sourire.. j'ai fini par les dessiné mdrr, comme on le dit on se rend compte de l'importance des choses que bien plus tard, mais au moins tu vois je suis content que ça se passe comme ça. Au moins j'ai pu t'apprécier d'une manière progressive avec le temps";
+
+PHOTOS[15].src =`src/cap14.png`;
+PHOTOS[15].date = "septembre";
+PHOTOS[15].caption = "J'ai fait saignier les oreilles de tout le monde avec ce son je me souviens... même moi j'écoute pas trop du James Artur mais voilà j'ai trop été dans le vibe, après tout le monde s'est mis à l'écouter en boucle aussi à cause de moi mdrrrr";
+
+PHOTOS[16].src =`src/cap15.png`;
+PHOTOS[16].date = "16 octobre 2026";
+PHOTOS[16].caption = "Du coup le 16 octobre.. au début l'idée c'était comme ça(Je sais mikorotana be), avec Fanou qui m'a aidée pour la direction artistique du site franchement.. en tout cas ça lui a bien plu l'idée de m'aider pour réaliser ça, elle était très contente même...après c'était pour me remonter le morale en faisant des trucs créatifs aussi.. en tout cas à chaque progrès on hurlait de joie.. ";

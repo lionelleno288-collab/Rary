@@ -649,3 +649,9 @@ svg.lines line.m {
       drop-shadow(0 0 8px rgba(255, 46, 147, .8));
   }
 }
+
+body > header {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
