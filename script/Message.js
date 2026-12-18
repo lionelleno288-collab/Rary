@@ -63,7 +63,7 @@ PHOTOS[12].caption = "Pour prendre l'air des fois pendant mes jogging je passe s
 
 PHOTOS[13].src =`src/cap16.jpg`;
 PHOTOS[13].date = "07 septembre";
-PHOTOS[13].caption = "Tu sais ma meilleure amie t'adore déjà.. j'aimerai bien que vous vous fassiez connaissance un jour, vous allez bien vous entendre";
+PHOTOS[13].caption = "Tu sais ma meilleure pote t'adore déjà.. j'aimerai bien que vous vous fassiez connaissance un jour, vous allez bien vous entendre";
 
 PHOTOS[14].src =`src/cap13.jpg`;
 PHOTOS[14].date = "18 Novembre 2026";
