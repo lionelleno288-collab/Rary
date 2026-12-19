@@ -32,16 +32,40 @@ body {
 /* ---------- HERO ---------- */
 .hero {
   position: relative;
-  height: 230px;
+  width: 100%;
+  aspect-ratio: 430 / 230;   
+  height: auto;
   margin-bottom: 8px;
 }
-.wave { scale: 80%; position: absolute; left: 10px; top: 36px; width: 120px; }
-.medal { position: absolute; right: 4px; top: 16px; width: 100px; }
-.Cinderella{ position: absolute; right: 0px; top: 16px; width: 100px; }
+.wave {
+  scale: 80%;
+  position: absolute;
+  left: 2.33%;      
+  top: 15.65%;      
+  width: 27.9%;     
+  height: auto;
+}
+.medal {
+  position: absolute;
+  right: 0.93%;     
+  top: 6.96%;       
+  width: 23.26%;    
+  height: auto;
+}
+.Cinderella {
+  position: absolute;
+  right: 0;
+  top: 6.96%;
+  width: 23.26%;
+  height: auto;
+}
 .portrait {
-  position: absolute; left: 50%; top: 8px;
+  position: absolute;
+  left: 50%;
+  top: 3.48%;       
   transform: translateX(-50%);
-  height: 225px; width: auto;
+  height: 97.8%;    
+  width: auto;
 }
 
 /* ---------- BANDEAU ---------- */
