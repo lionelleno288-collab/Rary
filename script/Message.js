@@ -37,7 +37,7 @@ PHOTOS[6].src =`src/cap3.jpg`;
 PHOTOS[6].date = "20 juillet 2026";
 PHOTOS[6].caption = "Là c'est sûr tu vas me traiter de fou";
 
-PHOTOS[7].src =`src/cap4.jpg`;
+PHOTOS[7].src =`src/cap7.jpg`;
 PHOTOS[7].date = "19 juillet 2026";
 PHOTOS[7].caption = "C'est le filtre dont je t'ai parlé dans les notes spotify, là où y a GOLDEN HOUR de JVKE.. d'ailleurs c'est un peu la raison pourquoi je me suis mis à écouter ses chansons, je t'avoue que JVKE je ne l'ai découvert qu'à ce moment là.";
 
@@ -45,7 +45,7 @@ PHOTOS[8].src =`src/cap9.jpg`;
 PHOTOS[8].date = "02 Mars 2026";
 PHOTOS[8].caption = "Notre première flamme 🔥heheee";
 
-PHOTOS[9].src =`src/cap7.jpg`;
+PHOTOS[9].src =`src/capY.jpg`;
 PHOTOS[9].date = "02/12/2026";
 PHOTOS[9].caption = "Tu sais quand j'ai regardé mes wrapped spotify j'étais sûr que ce serait des sons en rapport avec toi qui allaient sortir sur.. It will rain surtout et Always, je pense pour Always on a tous les deux été dans le same vibe mais pas pour les mêmes personnes.. genre réciproquement qw";
 
