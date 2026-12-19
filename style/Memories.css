@@ -257,4 +257,4 @@ dialog::backdrop { background: rgba(20, 20, 20, .55); }
 .close:active, .nav:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
 .nav:disabled { opacity: .35; cursor: default; box-shadow: none; transform: none; }
 
-#v-title a { color: rgb(0, 195, 255); text-decoration: underline; }
+#v-title a { color: rgb(0, 195, 255); text-decoration: underline; font-size: 18px}

@@ -31,7 +31,7 @@ PHOTOS[4].caption = "Ce jour là je ne pouvais vraiment pas m'ennuyer, bon on é
 
 PHOTOS[5].src =`src/cap2.jpg`;
 PHOTOS[5].date = "26 juillet 2026";
-PHOTOS[5].caption = "Tu vas me traiter de fou mais ce filtre m'a fait sourire bêtement ce jour là mdrr, je m'imaginais une scène où c'était réel";
+PHOTOS[5].caption = "Tu vas me traiter de fou mais ce filtre m'a fait sourire bêtement ce jour là mdrr, je m'imaginais une scène où c'était réel.. [link is here](https://share.snapchat.com/m/EP-rSSJDSuif7xoAHjrIRwGiiyB6bHSUurS3MQNJBWQ?src=memories&share_id=UPwUW5T3RDU&locale=fr-FR)";
 
 PHOTOS[6].src =`src/cap3.jpg`;
 PHOTOS[6].date = "20 juillet 2026";
@@ -39,7 +39,7 @@ PHOTOS[6].caption = "Là c'est sûr tu vas me traiter de fou";
 
 PHOTOS[7].src =`src/cap7.jpg`;
 PHOTOS[7].date = "19 juillet 2026";
-PHOTOS[7].caption = "C'est le filtre dont je t'ai parlé dans les notes spotify, là où y a GOLDEN HOUR de JVKE.. d'ailleurs c'est un peu la raison pourquoi je me suis mis à écouter ses chansons, je t'avoue que JVKE je ne l'ai découvert qu'à ce moment là. [Regarde](https://share.snapchat.com/m/EP-rSSJDSuif7xoAHjrIRwGiipPLWHnmhHiWEPqvk7c?src=memories&share_id=fZ2Luqgd4yY&locale=fr-FR)";
+PHOTOS[7].caption = "C'est le filtre dont je t'ai parlé dans les notes spotify, là où y a GOLDEN HOUR de JVKE.. d'ailleurs c'est un peu la raison pourquoi je me suis mis à écouter ses chansons, je t'avoue que JVKE je ne l'ai découvert qu'à ce moment là. [link is here](https://share.snapchat.com/m/EP-rSSJDSuif7xoAHjrIRwGiipPLWHnmhHiWEPqvk7c?src=memories&share_id=fZ2Luqgd4yY&locale=fr-FR)";
 
 PHOTOS[8].src =`src/cap9.jpg`;
 PHOTOS[8].date = "02 Mars 2026";
@@ -80,3 +80,7 @@ PHOTOS[16].caption = "Du coup le 16 octobre.. au début l'idée c'était comme �
 PHOTOS[17].src =`src/cap18.jpg`;
 PHOTOS[17].date = "11 fevrier 2026";
 PHOTOS[17].caption = "Ce jour là quand je t'ai rencontré, je me souviens c'était le jour où j'ai pris cette photo. Ce couché de soleil... c'était un mercredi, après les cours d'algèbre";
+
+PHOTOS[18].src =`src/cap19.jpg`;
+PHOTOS[18].date = "14 novembre 2026";
+PHOTOS[18].caption = "ce jour là je me souviens j'ai commencé le prototype de la page smile là regarde ces liens mdrrr... [link is here](https://share.snapchat.com/m/EP-rSSJDSuif7xoAHjrIRwGiiylxLXMdtN5Fxnf4tW4?src=memories&share_id=tYGFwa0xxqM&locale=fr-FR) [link 2 is here ](https://share.snapchat.com/m/EP-rSSJDSuif7xoAHjrIRwGiiyv9XnN3ndVZWSmDxIg?src=memories&share_id=ZAxXhoUhE9Q&locale=fr-FR)  [link 3 is here ](https://share.snapchat.com/m/EP-rSSJDSuif7xoAHjrIRwGiiyx9Qn3YuBmF--Y2rJ4?src=memories&share_id=kHL4XCB8-BA&locale=fr-FR)";
