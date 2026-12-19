@@ -222,12 +222,13 @@ dialog::backdrop { background: rgba(20, 20, 20, .55); }
   clip-path: var(--jagged);
 }
 .sheet header { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; min-height: 40px; }
-.sheet h2 { font-size: 20px; font-style: italic; font-weight: 800; line-height: 1.15; }
+.sheet h2 { font-size: 12px; font-style: italic; font-weight: 800; line-height: 1.15; }
 .v-date { margin-top: 3px; font-size: 12px; font-weight: 700; font-style: italic; color: var(--pink); }
 
 .v-photo {
   flex: 1; min-height: 0; margin: 12px 0;
   display: grid; place-items: center;
+  overflow: auto;
 }
 .v-photo img {
   max-width: 100%; max-height: 58vh;

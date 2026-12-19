@@ -1,5 +1,5 @@
 // Nombre de photos dans la galerie (change ce chiffre : 24, 40, 100...)
-const COUNT = 18;
+const COUNT = 25;
 
 // Les photos sont attendues dans images/photos/ sous les noms 01.jpg, 02.jpg, 03.jpg...
 const PHOTOS = Array.from({ length: COUNT }, (_, i) => ({
@@ -76,3 +76,7 @@ PHOTOS[15].caption = "J'ai fait saignier les oreilles de tout le monde avec ce s
 PHOTOS[16].src =`src/CapXX.png`;
 PHOTOS[16].date = "16 octobre 2026";
 PHOTOS[16].caption = "Du coup le 16 octobre.. au début l'idée c'était comme ça(Je sais mikorotana be), avec Fanou qui m'a aidée pour la direction artistique du site franchement.. en tout cas ça lui a bien plu l'idée de m'aider pour réaliser ça, elle était très contente même...après c'était pour me remonter le morale en faisant des trucs créatifs aussi.. en tout cas à chaque progrès on hurlait de joie.. ";
+
+PHOTOS[17].src =`src/cap18.jpg`;
+PHOTOS[17].date = "11 fevrier 2026";
+PHOTOS[17].caption = "Ce jour là quand je t'ai rencontré, je me souviens c'était le jour où j'ai pris cette photo. Ce couché de soleil... c'était un mercredi, après les cours d'algèbre";
