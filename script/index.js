@@ -20,19 +20,21 @@
   let active = null;                      
 
   wraps.forEach(wrap => {
-    wrap.classList.add('draggable');      
+    wrap.classList.add('draggable');
+    const bar = wrap.firstElementChild;      
 
     let dx = 0, dy = 0;                   
     let pid = null;                       
     let startX, startY, startDx, startDy, u, minX, maxX, minY, maxY;
 
     wrap.addEventListener('pointerdown', e => {
-      if (active) return;                                          // un autre bandeau est déjà en cours : on ignore
+      if (active) return;
+      if (!bar.contains(e.target)) return;  // toucher à côté ne fait rien                                          // un autre bandeau est déjà en cours : on ignore
       if (e.pointerType === 'mouse' && e.button !== 0) return;     // clic gauche uniquement
 
       active = wrap;
       pid = e.pointerId;
-      wrap.setPointerCapture(pid);                                 // continue de suivre même si le pointeur sort du bandeau
+      bar.setPointerCapture(pid);                                 // continue de suivre même si le pointeur sort du bandeau
 
       
       const c = collage.getBoundingClientRect();
@@ -66,7 +68,7 @@
 
     const stop = e => {
       if (active !== wrap || e.pointerId !== pid) return;
-      if (wrap.hasPointerCapture(pid)) wrap.releasePointerCapture(pid);
+      if (bar.hasPointerCapture(pid)) bar.releasePointerCapture(pid);
       wrap.classList.remove('is-dragging');
 
      

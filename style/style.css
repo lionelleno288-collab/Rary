@@ -291,7 +291,7 @@ body {
 .tape-wrap  { z-index: 1; top: calc(10 * var(--u)); }                          
 .tape-wrap2 { z-index: 3; top: calc(10 * var(--u)); }                          
 .tape-wrap3 { z-index: 2; top: calc(10 * var(--u)); }                          
-.tape-wrap4 { z-index: 2; top: calc(10 * var(--u)); }                         
+.tape-wrap4 { z-index: 2; top: calc(-200 * var(--u)); }                         
 .tape-wrap5 { z-index: 2; bottom: calc(50 * var(--u)); }                       
 .tape-wrap6 { z-index: 3; top: calc(10 * var(--u)); left: calc(50 * var(--u)); } 
 
@@ -385,6 +385,7 @@ body {
   --dx: 0;                                   
   --dy: 0;                                   
   translate: calc(var(--dx) * var(--u)) calc(var(--dy) * var(--u));  
+  pointer-events: none;
   touch-action: none;                        
   user-select: none;                         
   -webkit-user-select: none;
@@ -395,13 +396,17 @@ body {
 
 .collage .is-dragging {
   z-index: 10;                               
-  cursor: grabbing;
   transition: none;                          
 }
 
 
-.draggable > * { transition: scale .15s; }
+.draggable > * {
+  transition: scale .15s;
+  pointer-events: auto;
+  cursor: grab;
+}
 .is-dragging > * {
   animation-play-state: paused;
   scale: 1.06;
+  cursor: grabbing;
 }
