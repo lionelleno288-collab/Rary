@@ -51,7 +51,7 @@ PHOTOS[9].caption = "Tu sais quand j'ai regardé mes wrapped spotify j'étais s�
 
 PHOTOS[10].src =`src/cap10.jpg`;
 PHOTOS[10].date = "02/12/2026";
-PHOTOS[10].caption = "J'ai créer la playlist qu'en juillet du coup qui a pulvérisé mes 57 autres playlist cette année mdrr... En septembre là c'était quand t'as commencé à être distante, je pense c'est à ce moment là que j'ai commencé à de plus en plus comprendre que t'étais importante à mes yeux, aussi que j'ai commencé à me dire que ouais je suis vraiment amoureux du coup";
+PHOTOS[10].caption = "J'ai créer la playlist qu'en juillet du coup qui a pulvérisé mes 57 autres playlist cette année mdrr... En septembre là c'était quand t'as commencé à être distante, je pense c'est à ce moment là que j'ai commencé à de plus en plus comprendre que t'étais importante à mes yeux, aussi que j'ai commencé à me dire que ouais j'étais vraiment amoureux du coup";
 
 PHOTOS[11].src =`src/cap11.jpg`;
 PHOTOS[11].date = "06/12/2026";
