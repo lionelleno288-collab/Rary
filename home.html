@@ -30,7 +30,10 @@
         </path>
       </svg>
       <img class="medal" src="src/medal" alt="" aria-hidden="true">
-      <img class="portrait" src="src/Rary.png" alt="Portrait dessiné de Rary">
+      <svg class="portrait" id="dessin" viewBox="0 0 448 518" role="img" aria-label="Portrait dessiné au trait">
+        <mask id="revele" maskUnits="userSpaceOnUse" x="0" y="0" width="448" height="518"></mask>
+        <image id="image" width="448" height="518" mask="url(#revele)" href="src/Rary.png" />
+      </svg>
       <img class="Cinderella" src="src/Cinderella.png" alt="">
     </header>
 
@@ -148,6 +151,7 @@
       </div>
     </section>
     <script src="script/index.js"></script>
+    <script src="script/portrait.js"></script>
 
   </main>
 </body>

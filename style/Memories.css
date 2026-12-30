@@ -57,11 +57,11 @@
 }
 .note2 {
   position: absolute; right: 90px; top: 10px; scale: 15%;
-  width: 250px; margin: 0; line-height: 0; z-index: 1;
+  width: 250px; margin: 0; line-height: 0; z-index: 6;
 }
 .note {
   position: absolute; left: 220px; top: -90px; scale: 25%;
-  width: 250px; margin: 0; z-index: 2;
+  width: 250px; margin: 0; z-index: 6; background: none;
 }
 
 .feu {
@@ -89,7 +89,7 @@
   transform: rotate(-10deg);
 }
 .note3 {
-  z-index: 4;
+  z-index: 6;
   bottom: -150px;
   position: absolute;
   transform: rotate(-10deg);
@@ -117,11 +117,23 @@
 .top .shape--blue-right { top: 125px; width: 28px; height: 40px; }
 
 /* ---------- BANDEAU + ÉTIQUETTE (ombre noire qui suit le bord déchiré) ---------- */
-.tape-wrap { margin: 0 8px; position: relative; filter: drop-shadow(6px 8px 0 var(--ink)); }
-.tape-wrap .tape { margin: 0; box-shadow: none; }
-.tape {
-  bottom: 11px;
+.tape-wrapM { margin: 0 8px; position: relative; filter: drop-shadow(6px 8px 0 var(--ink)); z-index: 5; }
+.tape-wrapM .tapeM { margin: 0; box-shadow: none;}
+.tapeM {
+  background:
+    radial-gradient(rgba(0, 0, 0, 0.089) 1px, transparent 1.2px) 0 0 / 4px 4px,
+    var(--yellow);
+  bottom: 16px;
+  position: relative;
+  margin: 0 8px;
+  padding: 14px 22px 16px 28px;
   clip-path: polygon(0 4%, 3% 0, 97% 0, 100% 6%, 98% 20%, 100% 38%, 98% 55%, 100% 72%, 97% 100%, 3% 100%, 0 90%, 2% 70%, 0 50%, 2% 30%);
+}
+.tapeM p {
+  font-size: 12px;
+  line-height: 1.35;
+  font-style: italic;
+  font-weight: 600;
 }
 .name-row { filter: drop-shadow(4px 5px 0 var(--ink)); }
 .name-row .name-tag { box-shadow: none; }

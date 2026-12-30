@@ -83,3 +83,19 @@
     wrap.addEventListener('pointercancel', stop);
   });
 })();
+
+(() => {
+  const collage = document.querySelector('.collage');
+  if (!collage) return;
+
+  collage.classList.add('reveal');                 // cache les bandeaux (uniquement si le JS fonctionne)
+
+  const obs = new IntersectionObserver(entries => {
+    if (entries[0].isIntersecting) {
+      collage.classList.add('is-visible');         // lance l'animation
+      obs.disconnect();                            // une seule fois
+    }
+  }, { threshold: 0.25 });                         // quand 25 % du collage est visible
+
+  obs.observe(collage);
+})();
